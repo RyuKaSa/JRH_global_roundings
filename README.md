@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25461762.svg)](https://doi.org/10.5281/zenodo.25461762)
 
-**Claim:** the conjectures 1.2 and 2.4 of Asano, Katoh, Tamaki and Tokuyama (COCOON 2003, TCS 2004) are true for every connected graph with positive weights on the edges.
+**Claim:** the conjectures 1.2 and 2.4 of Asano, Katoh, Tamaki and Tokuyama (COCOON 2003, TCS 2004) are true for every connected graph with positive integer weights on the edges. For positive real weights, as in the paper, the result follows by a standard rational-approximation argument that is not formalized in Lean (see [verification.md](verification.md)).
 
 | Check | Status |
 |---|---|
