@@ -1,5 +1,7 @@
 # JRH_global_roundings: the number of global roundings of a graph
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25461762.svg)](https://doi.org/10.5281/zenodo.25461762)
+
 **Claim:** the conjectures 1.2 and 2.4 of Asano, Katoh, Tamaki and Tokuyama (COCOON 2003, TCS 2004) are true for every connected graph with positive weights on the edges.
 
 | Check | Status |
