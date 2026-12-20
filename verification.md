@@ -24,5 +24,8 @@ Three separate levels. A higher level does not replace a lower level.
 
 ## Level 3: human review (RyuKaSa)
 
-- **Status:** not yet.
-- **What to read:** `proof/Proof.lean` lines 15-65 (definitions and `Statement`) and lines 426-460 (final theorem), next to pages 2-4 of the paper.
+- **Status:** passed with the same caveat as level 2, 2026-12-20.
+- **Read:** the definitions and `Statement` (`proof/Proof.lean` lines 15-65) and the final theorem (lines 426-460), next to pages 2-4 of the paper.
+- **Reviewer:** RyuKaSa. Background in machine learning, not in this area of combinatorics. A second AI model was also used for a cross-check.
+- **Open point:** the same as level 2. The step from integer weights to real weights is not formalized.
+- **Expert review:** not yet.

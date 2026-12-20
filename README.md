@@ -6,7 +6,7 @@
 |---|---|
 | 1. Lean kernel | Passed (Lean 4.29.0, standard axioms only) |
 | 2. Statement fidelity (Claude, AI) | Passed, with one caveat (integer weights) |
-| 3. Human review (RyuKaSa) | Not yet |
+| 3. Human review (RyuKaSa) | Passed, same caveat (not a specialist review) |
 | Novelty | No earlier proof found |
 
 - [problem.md](problem.md): the problem and the theorem
