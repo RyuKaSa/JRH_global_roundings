@@ -20,11 +20,11 @@ outerplanar graphs and series-parallel graphs.
 
 Let G be a connected graph with n vertices and positive weights on the edges. Then:
 
-> _Editor's note (not part of the original text): the Lean proof covers positive integer weights. For real weights, see [verification.md](verification.md)._
-
 1. One input has at most n + 1 global roundings.
 2. There is an input that has n + 1 global roundings.
 3. The global roundings of one input are always affinely independent.
+
+> _Editor's note (not part of the original text): the Lean proof covers positive integer weights. For real weights, see [verification.md](verification.md)._
 
 ## Why it is useful
 
